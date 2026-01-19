@@ -21,3 +21,4 @@ def quick_sort(nums, start, end):
 nums = [3,1,2,4,7,6,8]
 quick_sort(nums, 0, len(nums)-1)
 print(nums)
+print("code ended here")
